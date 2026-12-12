@@ -12,3 +12,4 @@ Remember, it's self-paced so feel free to take a break! ☕️
 
 No changes needed. The tests pass.
 API tests pass as well.
+Frontend tests pass as well.
